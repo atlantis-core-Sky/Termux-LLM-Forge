@@ -1,0 +1,11 @@
+cat << 'EOF' > Modelfile
+FROM ./model-q4.gguf
+
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+PARAMETER num_ctx 4096
+
+SYSTEM """
+You are a helpful, direct technical assistant running locally on an offline device.
+"""
+EOF
