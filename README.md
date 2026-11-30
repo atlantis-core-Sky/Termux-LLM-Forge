@@ -14,7 +14,7 @@ If you try to install `cmake`, `pip`, or `llama.cpp` inside Termux/NetHunter, yo
 
 ---
 
-## The Pipeline (Step-by-Step)
+## The Pipeline
 
 ### 1. Download the Model
 Install `huggingface_hub` using `--break-system-packages` to bypass the Debian/Kali externally-managed environment block:
